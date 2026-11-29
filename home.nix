@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs-unstable, pkgs, ... }:
 {
   home.username = "user";
   home.homeDirectory = "/home/user";
@@ -65,8 +65,8 @@
   home.packages = with pkgs; [
     home-manager
     nixfmt-tree
-    mpvpaper
-    mpv
+    pkgs-unstable.mpvpaper
+    pkgs-unstable.mpv
     socat
     ripgrep
   ];
