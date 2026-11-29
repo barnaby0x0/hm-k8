@@ -159,6 +159,7 @@
           "naijnus/flatpak-bg"
           "styrish/modernclock"
           "avivbintangaringga/nix-monitor"
+          "rylos/usb-manager"
         ];
         auto_update = "all"; # "all" | "official" | "none"; background git updates on startup and every 6 hours
 
