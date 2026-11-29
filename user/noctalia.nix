@@ -160,6 +160,7 @@
           "styrish/modernclock"
           "avivbintangaringga/nix-monitor"
           "rylos/usb-manager"
+          "shadowshard4080/storage-manager"
         ];
         auto_update = "all"; # "all" | "official" | "none"; background git updates on startup and every 6 hours
 
@@ -212,6 +213,10 @@
       plugin_settings."rylos/usb-manager" = {
         auto_mount = false;
         file_manager = "nautilus";
+      };
+
+      plugin_settings."shadowshard4080/storage-manager" = {
+        low_space_warning = true;
       };
 
       # plugin_settings."noctalia/notes" = {
