@@ -42,6 +42,7 @@
   my.programs.niri.extraBinds = {
     "Mod+Shift+B".spawn = [ "brave" ];
     "Mod+Alt+T".spawn = [ "terminator" ];
+    "Mod+Alt+C".spawn-sh = "noctalia msg panel-toggle rylos/usb-manager:panel";
   };
 
   # Taille du curseur (méthode qui fonctionne)

@@ -209,6 +209,11 @@
         branch = "nixos-26.05";
       };
 
+      plugin_settings."rylos/usb-manager" = {
+        auto_mount = false;
+        file_manager = "nautilus";
+      };
+
       # plugin_settings."noctalia/notes" = {
       #   notes_dir = "/home/user/Documents/Notes";
       #   extension = "md,txt,org";
