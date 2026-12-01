@@ -44,6 +44,13 @@
     "Mod+Alt+T".spawn = [ "terminator" ];
     "Mod+Alt+C".spawn-sh = "noctalia msg panel-toggle rylos/usb-manager:panel";
     "Mod+Alt+S".spawn-sh = "noctalia msg panel-toggle shadowshard4080/storage-manager:manager";
+    "Mod+A" = {
+      _props = {
+        repeat = false;
+        hotkey-overlay-title = "Overview";
+      };
+      toggle-overview = { };
+    };
   };
 
   # Taille du curseur (méthode qui fonctionne)
