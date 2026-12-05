@@ -44,6 +44,7 @@
 
         end = [
           "audio-vis"
+          "weather"
           "media"
           "tray"
           "network"
