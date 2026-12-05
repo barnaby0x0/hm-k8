@@ -148,11 +148,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1795969546,
-        "narHash": "sha256-QN9E+uoZswySh02NLucnlPRazcScHckmzbL8BCbuT+M=",
+        "lastModified": 1795974570,
+        "narHash": "sha256-vCBLzW7WjtS9G0SjgFxdfwqeQa2Aw8Qv6BOpPAokNXw=",
         "owner": "barnaby0x0",
         "repo": "nix-config",
-        "rev": "6a09c7ef41873112d58e85ff1a1b3de653e402d9",
+        "rev": "a7e671ec7a9ad626c5a1b4e2503cb6c67ecbdb47",
         "type": "github"
       },
       "original": {
@@ -423,11 +423,11 @@
     },
     "nixpkgs-unstable_2": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
@@ -471,11 +471,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1795961012,
-        "narHash": "sha256-3LOivDLQOnFHDR/7WGMYu3ZrZDNg5qqwxE3QZ4KFtbA=",
+        "lastModified": 1795969583,
+        "narHash": "sha256-TA+nSC4PY09bRW/ssxcLxu9HHPvWzKL0bUdsUfeZUWA=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "646d6a15afa48f98e5d2208e9637d095bfc72aa4",
+        "rev": "83b42809fb3b1d25c976c163a6efc8efc992816b",
         "type": "github"
       },
       "original": {
