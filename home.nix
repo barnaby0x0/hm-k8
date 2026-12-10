@@ -1,33 +1,33 @@
-{ pkgs-unstable, pkgs, ... }:
-let
-
-  azertyDigits = [
-    "ampersand"
-    "eacute"
-    "quotedbl"
-    "apostrophe"
-    "parenleft"
-    "Minus"
-    "egrave"
-    "underscore"
-    "ccedilla"
-  ];
-
-  workspaceBinds = lib.listToAttrs (
-    lib.concatLists (
-      lib.imap1 (i: key: [
-        {
-          name = "Mod+${key}";
-          value.focus-workspace = i;
-        }
-        {
-          name = "Mod+Ctrl+${key}";
-          value.move-column-to-workspace = i;
-        }
-      ]) azertyDigits
-    )
-  );
-in
+{ pkgs-unstable, pkgs, lib, ... }:
+#let
+#
+#  azertyDigits = [
+#    "ampersand"
+#    "eacute"
+#    "quotedbl"
+#    "apostrophe"
+#    "parenleft"
+#    "Minus"
+#    "egrave"
+#    "underscore"
+#    "ccedilla"
+#  ];
+#
+#  workspaceBinds = lib.listToAttrs (
+#    lib.concatLists (
+#      lib.imap1 (i: key: [
+#        {
+#          name = "Mod+${key}";
+#          value.focus-workspace = i;
+#        }
+#        {
+#          name = "Mod+Ctrl+${key}";
+#          value.move-column-to-workspace = i;
+#        }
+#      ]) azertyDigits
+#    )
+#  );
+#in
 {
   home.username = "user";
   home.homeDirectory = "/home/user";
@@ -82,7 +82,8 @@ in
   #   "Mod+Ctrl+S".spawn-sh = "noctalia msg panel-toggle shadowshard4080/storage-manager:manager";
   # };
 
-  my.programs.niri.extraBinds = workspaceBinds // {
+  #my.programs.niri.extraBinds = workspaceBinds // {
+  my.programs.niri.extraBinds = {
 
     "Mod+Shift+B".spawn = [ "brave" ];
     "Mod+Alt+T".spawn = [ "terminator" ];
