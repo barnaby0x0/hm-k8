@@ -1,4 +1,33 @@
 { pkgs-unstable, pkgs, ... }:
+let
+
+  azertyDigits = [
+    "ampersand"
+    "eacute"
+    "quotedbl"
+    "apostrophe"
+    "parenleft"
+    "Minus"
+    "egrave"
+    "underscore"
+    "ccedilla"
+  ];
+
+  workspaceBinds = lib.listToAttrs (
+    lib.concatLists (
+      lib.imap1 (i: key: [
+        {
+          name = "Mod+${key}";
+          value.focus-workspace = i;
+        }
+        {
+          name = "Mod+Ctrl+${key}";
+          value.move-column-to-workspace = i;
+        }
+      ]) azertyDigits
+    )
+  );
+in
 {
   home.username = "user";
   home.homeDirectory = "/home/user";
@@ -39,7 +68,22 @@
   };
 
   # Override binds
-  my.programs.niri.extraBinds = {
+  # my.programs.niri.extraBinds = {
+  #   "Mod+Shift+B".spawn = [ "brave" ];
+  #   "Mod+Alt+T".spawn = [ "terminator" ];
+  #   "Mod+Alt+C".spawn-sh = "noctalia msg panel-toggle rylos/usb-manager:panel";
+  #   "Mod+A" = {
+  #     _props = {
+  #       repeat = false;
+  #       hotkey-overlay-title = "Overview";
+  #     };
+  #     toggle-overview = { };
+  #   };
+  #   "Mod+Ctrl+S".spawn-sh = "noctalia msg panel-toggle shadowshard4080/storage-manager:manager";
+  # };
+
+  my.programs.niri.extraBinds = workspaceBinds // {
+
     "Mod+Shift+B".spawn = [ "brave" ];
     "Mod+Alt+T".spawn = [ "terminator" ];
     "Mod+Alt+C".spawn-sh = "noctalia msg panel-toggle rylos/usb-manager:panel";
@@ -51,6 +95,19 @@
       toggle-overview = { };
     };
     "Mod+Ctrl+S".spawn-sh = "noctalia msg panel-toggle shadowshard4080/storage-manager:manager";
+
+    # AZERTY : [ ] en US = ^ $
+    "Mod+dead_circumflex".consume-or-expel-window-left = { };
+    "Mod+dollar".consume-or-expel-window-right = { };
+
+    # AZERTY : , . / en US = ; : !
+    "Mod+semicolon".consume-window-into-column = { };
+    "Mod+colon".expel-window-from-column = { };
+    "Mod+Shift+exclam".show-hotkey-overlay = { };
+
+    # AZERTY : - en US = )   (Mod+Minus est repris par le workspace 6)
+    "Mod+parenright".set-column-width = "-10%";
+    "Mod+Shift+parenright".set-window-height = "-10%";
   };
 
   # Taille du curseur (méthode qui fonctionne)
