@@ -49,9 +49,9 @@
   };
 
   programs = {
-    alacritty = {
-      enable = true;
-    };
+    # alacritty = {
+    #   enable = true;
+    # };
     keepassxc = {
       enable = true;
       autostart = false;
