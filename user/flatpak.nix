@@ -1,4 +1,4 @@
-{ ... }:
+{ config, ... }:
 
 {
 
@@ -25,4 +25,8 @@
       "org.sqlitebrowser.sqlitebrowser"
     ];
   };
+
+  xdg.systemDirs.data = [
+    "${config.home.homeDirectory}/.local/share/flatpak/exports/share"
+  ];
 }
