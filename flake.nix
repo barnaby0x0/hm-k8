@@ -1,7 +1,7 @@
 {
   inputs = {
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nix-config.url = "github:barnaby0x0/nix-config/v0.4";
+    nix-config.url = "github:barnaby0x0/nix-config/v0.5";
     home-manager.follows = "nix-config/home-manager";
   };
 
