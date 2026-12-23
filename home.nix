@@ -139,5 +139,6 @@
     pkgs-unstable.mpv
     socat
     ripgrep
+    virt-viewer
   ];
 }
