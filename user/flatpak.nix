@@ -29,6 +29,7 @@
       "org.kde.yakuake"
       "org.keepassxc.KeePassXC"
       "org.sqlitebrowser.sqlitebrowser"
+      "io.github.gnacho.Scribe"
     ];
   };
 
