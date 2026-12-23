@@ -22,6 +22,7 @@
       "net.sourceforge.mcomix"
       "org.electrum.electrum"
       "org.gnome.Calculator"
+      "org.gnome.gitg"
       "org.gnome.meld"
       "org.kde.kleopatra"
       "org.kde.okular"
