@@ -30,6 +30,7 @@
       "org.keepassxc.KeePassXC"
       "org.sqlitebrowser.sqlitebrowser"
       "io.github.gnacho.Scribe"
+      "io.github.totoshko88.RustConn"
     ];
   };
 
