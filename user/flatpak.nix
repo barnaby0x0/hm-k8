@@ -5,6 +5,11 @@
   services.flatpak = {
     enable = true;
 
+    update.auto = {
+      enable = true;
+      onCalendar = "weekly";
+    };
+
     packages = [
       "com.github.qarmin.czkawka"
       "com.github.tchx84.Flatseal"
