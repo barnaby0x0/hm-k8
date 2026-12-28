@@ -140,5 +140,7 @@
     socat
     ripgrep
     virt-viewer
+    btop
+    htop
   ];
 }
