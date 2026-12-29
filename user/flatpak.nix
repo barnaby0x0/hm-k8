@@ -11,6 +11,7 @@
     };
 
     packages = [
+      "io.github.kolunmi.Bazaar"
       "com.github.qarmin.czkawka"
       "com.github.tchx84.Flatseal"
       "com.obsproject.Studio"
