@@ -48,12 +48,9 @@
     email = "victor@mail.net";
   };
 
-  programs = {
-    # alacritty = {
-    #   enable = true;
-    # };
-    aichat.enable =true;
-    
+  my.programs.aichat.enable = true;
+
+  programs = {    
     keepassxc = {
       enable = true;
       autostart = false;
