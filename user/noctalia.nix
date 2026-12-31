@@ -149,6 +149,13 @@
           always_show = false; # n'apparaît que s'il y a des apps en arrière-plan
           show_count = true;
         };
+
+        volume = {
+          actions = {
+            scroll_up = "volume-up 2%";
+            scroll_down = "volume-down 2%";
+          };
+        };
       };
 
       plugins = {

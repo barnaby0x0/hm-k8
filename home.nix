@@ -48,7 +48,7 @@
     email = "victor@mail.net";
   };
 
-  programs = {    
+  programs = {
     keepassxc = {
       enable = true;
       autostart = false;
