@@ -48,8 +48,6 @@
     email = "victor@mail.net";
   };
 
-  my.programs.aichat.enable = true;
-
   programs = {    
     keepassxc = {
       enable = true;
@@ -62,6 +60,7 @@
   };
 
   my.programs = {
+    aichat.enable = true;
     brave.enable = true;
     codium.enable = true;
     firefox.enable = true;
