@@ -52,6 +52,8 @@
     # alacritty = {
     #   enable = true;
     # };
+    aichat.enable =true;
+    
     keepassxc = {
       enable = true;
       autostart = false;
