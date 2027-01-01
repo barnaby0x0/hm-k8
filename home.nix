@@ -66,6 +66,7 @@
     firefox.enable = true;
     git.enable = true;
     opencode.enable = true;
+    skills.enable = true;
     terminator.enable = true;
     vim.enable = true;
     zsh.enable = true;
