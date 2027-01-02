@@ -81,6 +81,11 @@
         port = 4098;
         cloud = true;
       };
+      sandbox = {
+        path = "Workspace/openbox/sandbox";
+        port = 4099;
+        cloud = true;
+      };
     };
   };
 
