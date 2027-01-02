@@ -237,10 +237,24 @@
         mode = "dark";
         source = "wallpaper";
         wallpaper_scheme = "m3-content";
-        # templates = {
-        #   enable_builtin_templates = true;
-        #   builtin_ids = [ "niri" ];
-        # };
+
+        templates = {
+          # onglet "Intégré"
+          enable_builtin_templates = true;
+          builtin_ids = [
+            "niri"
+            "gtk3"
+            "gtk4"
+            "qt"
+            "foot"
+            "btop"
+            "alacritty"
+          ];
+
+          # onglet "Communauté"
+          enable_community_templates = true;
+          community_ids = [ "opencode" "tmux" ];
+        };
 
       };
 
