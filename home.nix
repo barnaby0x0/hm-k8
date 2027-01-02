@@ -73,7 +73,7 @@
     opencode.projects = {
       home-manager = {
         path = "Workspace/home-manager";
-        port = 4098;
+        port = 4097;
         cloud = false;
       };
       nix-config = {
