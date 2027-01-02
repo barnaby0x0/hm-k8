@@ -65,16 +65,23 @@
     codium.enable = true;
     firefox.enable = true;
     git.enable = true;
-    opencode.enable = true;
     skills.enable = true;
     terminator.enable = true;
     vim.enable = true;
     zsh.enable = true;
-  };
-  my.programs.opencode.projects.home-manager = {
-    path = "Workspace/home-manager";
-    port = 4098;
-    cloud = true;
+    opencode.enable = true;
+    opencode.projects = {
+      home-manager = {
+        path = "Workspace/home-manager";
+        port = 4098;
+        cloud = false;
+      };
+      nix-config = {
+        path = "Workspace/nix-config";
+        port = 4098;
+        cloud = true;
+      };
+    };
   };
 
   # Override binds
