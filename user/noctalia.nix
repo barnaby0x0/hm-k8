@@ -253,7 +253,10 @@
 
           # onglet "Communauté"
           enable_community_templates = true;
-          community_ids = [ "opencode" "tmux" ];
+          community_ids = [
+            "opencode"
+            "tmux"
+          ];
         };
 
       };

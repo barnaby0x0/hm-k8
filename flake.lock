@@ -205,11 +205,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1798893696,
-        "narHash": "sha256-7gdO57KGDiCM8Bu8rBmW3nigN1WEfxxGjYRyvX/rsGY=",
+        "lastModified": 1798911936,
+        "narHash": "sha256-ffHwVd0PFRs5+3oUjLIA/CEFkniWbcG2Ti1nSZAbORg=",
         "owner": "barnaby0x0",
         "repo": "nix-config",
-        "rev": "9f68f971bfdf0cd3525c51f78bed3a3aee17b336",
+        "rev": "db18280932973f41910c39ba6d3588df5fe6c81c",
         "type": "github"
       },
       "original": {

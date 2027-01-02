@@ -71,6 +71,11 @@
     vim.enable = true;
     zsh.enable = true;
   };
+  my.programs.opencode.projects.home-manager = {
+    path = "Workspace/home-manager";
+    port = 4098;
+    cloud = true;
+  };
 
   # Override binds
   # my.programs.niri.extraBinds = {
