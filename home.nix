@@ -79,7 +79,7 @@
       nix-config = {
         path = "Workspace/nix-config";
         port = 4098;
-        cloud = true;
+        cloud = false;
       };
       sandbox = {
         path = "Workspace/openbox/sandbox";
